@@ -1,0 +1,24 @@
+.lastfm-to-lidarr-button {
+  align-items: center;
+  background: #d51007;
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font: 700 13px/1.2 Arial, sans-serif;
+  justify-content: center;
+  margin: 8px 8px 8px 0;
+  min-height: 34px;
+  padding: 8px 12px;
+  vertical-align: middle;
+}
+
+.lastfm-to-lidarr-button:hover:not(:disabled) {
+  background: #b80d06;
+}
+
+.lastfm-to-lidarr-button:disabled {
+  cursor: default;
+  opacity: 0.75;
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Last.fm to Lidarr Options</title>
+    <link rel="stylesheet" href="src/options.css">
+  </head>
+  <body>
+    <main class="page">
+      <h1>Last.fm to Lidarr</h1>
+
+      <form id="settings-form" class="settings-form">
+        <label>
+          <span>Lidarr URL</span>
+          <input id="lidarrUrl" name="lidarrUrl" type="url" placeholder="http://localhost:8686" required>
+        </label>
+
+        <label>
+          <span>API key</span>
+          <input id="apiKey" name="apiKey" type="password" autocomplete="off" required>
+        </label>
+
+        <div class="actions">
+          <button id="test-connection" type="button">Test connection</button>
+          <button id="load-profiles" type="button">Load folders and profiles</button>
+        </div>
+
+        <label>
+          <span>Root folder</span>
+          <select id="rootFolderPath" name="rootFolderPath"></select>
+        </label>
+
+        <label>
+          <span>Quality profile</span>
+          <select id="qualityProfileId" name="qualityProfileId"></select>
+        </label>
+
+        <label>
+          <span>Metadata profile</span>
+          <select id="metadataProfileId" name="metadataProfileId"></select>
+        </label>
+
+        <label class="check">
+          <input id="searchForNewAlbum" name="searchForNewAlbum" type="checkbox">
+          <span>Ask Lidarr to search immediately after adding</span>
+        </label>
+
+        <div class="actions">
+          <button type="submit">Save settings</button>
+        </div>
+
+        <p id="status" class="status" role="status"></p>
+      </form>
+    </main>
+
+    <script src="src/options.js"></script>
+  </body>
+</html>

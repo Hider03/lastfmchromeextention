@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Last.fm to Lidarr",
+  "description": "Add a button on Last.fm album pages to queue a Lidarr album search.",
+  "version": "0.1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.last.fm/*", "https://last.fm/*", "<all_urls>"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.last.fm/music/*", "https://last.fm/music/*"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Last.fm to Lidarr",
+    "default_popup": "popup.html"
+  }
+}
